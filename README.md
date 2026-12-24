@@ -221,6 +221,14 @@ Small libraries that make biometric and attendance integrations easier. Each has
   <img src="https://img.shields.io/badge/DEV.to-000000?style=for-the-badge&logo=devdotto&logoColor=white"/>
 </a>
 
+<a href="https://medium.com/@sreethulkrishna24">
+  <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
+</a>
+
+<a href="https://peerlist.io/sreethul24">
+  <img src="https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white"/>
+</a>
+
 <a href="https://stackoverflow.com/users/21952259/sreethul">
   <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white"/>
 </a>
@@ -237,7 +245,7 @@ Small libraries that make biometric and attendance integrations easier. Each has
 
 I actively contribute to open-source HRMS & CRM ecosystems and enjoy building tools that help businesses automate operations efficiently.
 
-If you like my work, consider ⭐ starring repositories and contributing to the community. More of my work, libraries and writing: **[sreethulkrishna.github.io](https://sreethulkrishna.github.io/)**.
+If you like my work, consider ⭐ starring repositories and contributing to the community. More of my work, libraries and writing: **[sreethulkrishna.github.io](https://sreethulkrishna.github.io/)** · [Medium](https://medium.com/@sreethulkrishna24) · [DEV](https://dev.to/sreethulkrishna) · [Peerlist](https://peerlist.io/sreethul24).
 
 ---
 
